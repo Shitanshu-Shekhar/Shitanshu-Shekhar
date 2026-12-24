@@ -23,7 +23,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2200&pause=4000&color=00E5C3&multiline=true&repeat=true&width=720&height=190&lines=%24+whoami;%3E+CSE+student+at+Chandigarh+University+(CGPA+8.32);%3E+I+build+full-stack+apps+with+Java+and+MERN;%3E+I+love+turning+hard+problems+into+useful+software;%3E+Ara%2C+Bihar%2C+India;%3E+Looking+for+an+SDE+internship" alt="CSE student at Chandigarh University, CGPA 8.32, from Ara, Bihar. Builds full-stack apps with Java and MERN and is looking for an SDE internship." />
+<img src="./about.svg" width="100%" alt="CSE student at Chandigarh University (CGPA 8.32) from Ara, Bihar. Builds full-stack apps with Java and MERN, is learning Spring Boot and backend system design, has solved 600+ LeetCode problems and is open to software engineering internships." />
 
 </div>
 
