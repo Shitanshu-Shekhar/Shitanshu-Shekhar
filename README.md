@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Shitanshu%20Shekhar&fontSize=54&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Aspiring%20Software%20Engineer&descSize=20&descAlignY=58" width="100%" alt="Shitanshu Shekhar, Aspiring Software Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=130&section=header&animation=twinkling" width="100%" alt="" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=00E5C3&center=true&vCenter=true&width=800&lines=Java+Developer+%E2%98%95;MERN+Stack+Developer+%F0%9F%9A%80;600%2B+LeetCode+Problems+Solved+%F0%9F%A7%A0;LeetCode+Knight+%E2%9A%94%EF%B8%8F;Open+to+Software+Engineering+Internships" alt="Java developer, MERN stack developer, 600+ LeetCode problems, LeetCode Knight" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=44&duration=3500&pause=1200&color=00E5C3&center=true&vCenter=true&width=800&height=80&lines=Hi+%F0%9F%91%8B+I'm+Shitanshu;Shitanshu+Shekhar;Code.+Build.+Repeat." alt="Hi, I'm Shitanshu Shekhar" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=900&color=A78BFA&center=true&vCenter=true&width=800&lines=Aspiring+Software+Engineer;Java+Developer+%E2%98%95;MERN+Stack+Developer+%F0%9F%9A%80;600%2B+LeetCode+Problems+Solved+%F0%9F%A7%A0;LeetCode+Knight+%E2%9A%94%EF%B8%8F" alt="Aspiring Software Engineer, Java and MERN developer, 600+ LeetCode problems, LeetCode Knight" />
 
 <br/>
 
@@ -23,7 +25,48 @@
 
 <div align="center">
 
-<img src="./about.svg" width="100%" alt="CSE student at Chandigarh University (CGPA 8.32) from Ara, Bihar. Builds full-stack apps with Java and MERN, is learning Spring Boot and backend system design, has solved 600+ LeetCode problems and is open to software engineering internships." />
+### *I turn hard problems into useful software.*
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 Education
+**B.E. Computer Science Engineering**<br/>
+Chandigarh University · CGPA 8.32
+
+</td>
+<td width="50%" valign="top">
+
+### 🚀 What I Build
+**Full-stack web apps**<br/>
+Java · MERN · REST APIs
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌱 Currently Learning
+**Spring Boot**<br/>
+Backend system design
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 Problem Solving
+**600+ LeetCode problems**<br/>
+Knight badge · 369-day max streak
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+📍 Ara, Bihar, India &nbsp;•&nbsp; 🟢 **Open to Software Engineering internships**
 
 </div>
 
