@@ -2,6 +2,10 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=130&section=header&animation=twinkling" width="100%" alt="" />
 
+<img src="./profile.svg" width="260" alt="Photo of Shitanshu Shekhar" />
+
+<br/>
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=44&duration=3500&pause=1200&color=00E5C3&center=true&vCenter=true&width=800&height=80&lines=Hi+%F0%9F%91%8B+I'm+Shitanshu;Shitanshu+Shekhar;Code.+Build.+Repeat." alt="Hi, I'm Shitanshu Shekhar" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=900&color=A78BFA&center=true&vCenter=true&width=800&lines=Aspiring+Software+Engineer;Java+Developer+%E2%98%95;MERN+Stack+Developer+%F0%9F%9A%80;600%2B+LeetCode+Problems+Solved+%F0%9F%A7%A0;LeetCode+Knight+%E2%9A%94%EF%B8%8F" alt="Aspiring Software Engineer, Java and MERN developer, 600+ LeetCode problems, LeetCode Knight" />
