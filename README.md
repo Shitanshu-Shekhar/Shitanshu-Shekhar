@@ -1,28 +1,15 @@
 <div align="center">
 
-# 👋 Hi, I'm Shitanshu Shekhar
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00c7b7&height=220&section=header&text=Shitanshu%20Shekhar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Aspiring%20Software%20Engineer%20%7C%20Java%20%7C%20Full-Stack&descSize=18&descAlignY=58" width="100%" alt="Shitanshu Shekhar, Aspiring Software Engineer" />
 
-### 🚀 Aspiring Software Engineer | MERN Stack Developer | Java Developer | DSA Enthusiast
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=MERN+Stack+Developer;Java+Developer;Full-Stack+Web+Applications;DSA+Enthusiast;400%2B+LeetCode+Problems+Solved;Building+Real-World+Applications;Open+to+SDE+%2F+Full-Stack+Internships" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C7B7&center=true&vCenter=true&width=750&lines=Java+%2B+React+Developer;Building+Thoughtful+Software;Solving+Useful+Problems;400%2B+LeetCode+Problems+Solved;Open+to+SDE+%2F+Full-Stack+Internships" alt="Typing introduction" />
 
 <br/>
 
-<a href="https://www.linkedin.com/in/shitanshu-shekhar-52af70353/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/Shitanshu-Shekhar">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://leetcode.com/u/Shitanshu_1234/">
-  <img src="https://img.shields.io/badge/LeetCode-400%2B_Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
-<a href="https://frolicking-crumble-45a0e7.netlify.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=google-chrome&logoColor=white"/>
-</a>
-<a href="mailto:shekharshitanshu8@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<a href="https://portfolio-shitu.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/shitanshu-shekhar-52af70353/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/Shitanshu_1234/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+<a href="mailto:shekharshitanshu8@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
@@ -30,76 +17,76 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Science Engineering student at **Chandigarh University** (CGPA: 8.32)
-- 🌐 Specializing in **MERN Stack Development** — building responsive, full-stack web applications
-- 🧠 Strong problem-solving foundation with **400+ LeetCode problems solved** in **Java**
-- 🚀 Currently exploring **Spring Boot** and backend system design
-- ⚡ I enjoy turning ideas into clean, real-world, user-friendly products
-- 🎯 Seeking **Full-Stack Developer / SDE internship** opportunities
+> Building thoughtful software with **Java**, **React**, and a strong foundation in computer science.
+
+```java
+public class Shitanshu {
+    String role       = "Aspiring Software Engineer";
+    String education  = "CSE @ Chandigarh University (CGPA: 8.32)";
+    String[] focus    = {"Java", "Full-Stack Development", "Problem Solving"};
+    String learning   = "Spring Boot & Backend System Design";
+    String lookingFor = "SDE / Full-Stack Developer Internship";
+}
+```
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 🎨 Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
-</p>
+<div align="center">
 
-### ⚙️ Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,spring" />
-</p>
+| Area | Tools |
+|:---:|:---:|
+| **Languages** | <img src="https://skillicons.dev/icons?i=java,js,py,cpp" alt="Java, JavaScript, Python, C++" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,tailwind,html,css" alt="React, Tailwind CSS, HTML, CSS" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=spring,nodejs,express" alt="Spring, Node.js, Express" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="MongoDB, MySQL" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" alt="Git, GitHub, VS Code, Postman, npm" /> |
 
-### 🗄️ Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-</p>
-
-### 💻 Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=js,java,py,cpp" />
-</p>
-
-### 🔧 Tools & Technologies
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" />
-</p>
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🎓 Online Course & Examination Platform
-> Full-stack e-learning platform for online course enrollment, timed examinations, and automated result generation.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Tech Stack:** `React (Vite)` `Spring Boot` `Java 17` `H2 Database`
+### 🎓 Online Course & Exam Platform
 
-**✨ Highlights**
-- 📚 Course management with 10+ REST API endpoints
-- 📝 Quiz delivery and timed examinations
-- 📊 Automatic result computation and grading
-- 🎓 Automated certificate generation for successful candidates
-- 📱 Mobile-first, responsive UI across devices
+E-learning platform for course enrollment, timed exams and automated results.
 
-🔗 [View Repository](https://github.com/Shitanshu-Shekhar/online-course-exam-platform-sdd)
+`React (Vite)` `Spring Boot` `Java 17` `H2`
 
----
+- 📚 10+ REST API endpoints
+- 📝 Timed quizzes and examinations
+- 📊 Automatic grading
+- 🏅 Certificate generation
+- 📱 Mobile-first UI
+
+<a href="https://github.com/Shitanshu-Shekhar/online-course-exam-platform-sdd"><img src="https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github" alt="View code" /></a>
+
+</td>
+<td width="50%" valign="top">
 
 ### 🎬 CinemaHub Lite
-> Full-stack movie ticket booking platform with an interactive, end-to-end user experience.
 
-**Tech Stack:** `React` `Tailwind CSS` `Node.js` `Express` `MongoDB`
+Movie ticket booking platform with an interactive, end-to-end experience.
 
-**✨ Highlights**
-- 🎬 Movie browsing and interactive seat-map selection
-- 🔐 Secure JWT-based user authentication
-- 👨‍💼 Role-based admin dashboard for managing movies, shows & bookings
-- 💳 End-to-end payment processing
+`React` `Tailwind CSS` `Node.js` `Express` `MongoDB`
+
+- 💺 Interactive seat-map selection
+- 🔐 JWT authentication
+- 👨‍💼 Role-based admin dashboard
+- 💳 Payment processing
 - 🎁 Rewards / loyalty system
-- 📱 Polished, mobile-friendly UI/UX
 
-🌐 [Live Demo](https://cinema-hub-black.vercel.app/)
+<a href="https://cinema-hub-black.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -107,21 +94,13 @@
 
 <div align="center">
 
-### 🏆 400+ Problems Solved on LeetCode
+**🏆 400+ problems solved on LeetCode in Java**
 
-</div>
+`Arrays` `Strings` `Hashing` `Binary Search` `Linked Lists` `Stack & Queue`
+`Trees` `Graphs` `Greedy` `Dynamic Programming` `Recursion` `Backtracking`
 
-I regularly practice:
+<img src="https://leetcard.jacoblin.cool/Shitanshu_1234?theme=dark&font=baloo2&ext=heatmap" alt="LeetCode stats" />
 
-```text
-Arrays              Strings             Hashing
-Binary Search       Linked Lists        Stack & Queue
-Trees               Graphs              Greedy Algorithms
-Dynamic Programming Recursion           Backtracking
-```
-
-<div align="center">
-  <img src="https://leetcard.jacoblin.cool/Shitanshu_1234?theme=dark&font=baloo2&ext=heatmap" alt="LeetCode Stats" />
 </div>
 
 ---
@@ -129,43 +108,32 @@ Dynamic Programming Recursion           Backtracking
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Shitanshu-Shekhar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Shitanshu-Shekhar&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165"/>
-</div>
 
-<div align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Shitanshu-Shekhar&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img src="https://github-stats-extended.vercel.app/api?username=Shitanshu-Shekhar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub stats" />
+<img src="https://streak-stats.demolab.com/?user=Shitanshu-Shekhar&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak" />
+
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Shitanshu-Shekhar&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
 </div>
 
 ---
 
 ## 📜 Certifications
 
-- 🤖 AI Foundations: Prompt Engineering with ChatGPT — Arizona State University (Coursera)
-- 🐍 Python for Data Science & AI Development — IBM (Coursera)
-- 📈 GenAI Powered Data Analytics Job Simulation — Forage
+- 🤖 **AI Foundations: Prompt Engineering with ChatGPT**, Arizona State University (Coursera)
+- 🐍 **Python for Data Science & AI Development**, IBM (Coursera)
+- 📈 **GenAI Powered Data Analytics Job Simulation**, Forage
 
 ---
 
-## 🤝 Let's Connect
-
 <div align="center">
 
-I'm actively looking for **Full-Stack Developer / SDE internship** opportunities.
-Feel free to reach out — always happy to collaborate on interesting projects!
+### 🤝 Let's Connect
 
-<a href="https://www.linkedin.com/in/shitanshu-shekhar-52af70353/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:shekharshitanshu8@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Say_Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://frolicking-crumble-45a0e7.netlify.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Explore-00C7B7?style=for-the-badge&logo=google-chrome&logoColor=white"/>
-</a>
+I'm looking for **SDE / Full-Stack Developer internships** and happy to collaborate on interesting projects.
 
-<br/><br/>
+⭐ If you find my work interesting, consider starring my repositories!
 
-⭐️ If you find my work interesting, consider starring my repositories!
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c7b7,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="" />
 
 </div>
